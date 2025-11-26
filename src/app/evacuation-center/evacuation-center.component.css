@@ -1,0 +1,84 @@
+/* --- Main Container --- */
+:host {
+  display: block;
+  max-width: 750px;
+  margin: 30px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* --- Color Theme (two colors) --- */
+:root {
+  --primary: #1d4ed8; /* Blue */
+  --secondary: #f97316; /* Orange */
+}
+
+/* --- Titles --- */
+h2, h3 {
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+/* --- Form Styling --- */
+form {
+  background: #f8f9fc;
+  padding: 20px;
+  border-left: 5px solid var(--primary);
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+form input,
+form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+/* --- Buttons --- */
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  color: white;
+  background: var(--primary);
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #163ca5;
+}
+
+/* --- List --- */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: white;
+  margin-bottom: 10px;
+  padding: 14px;
+  border-radius: 10px;
+  border-left: 5px solid var(--secondary);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+li button {
+  margin-left: 6px;
+  background: var(--secondary);
+}
+
+li button:hover {
+  background: #c85d11;
+}
