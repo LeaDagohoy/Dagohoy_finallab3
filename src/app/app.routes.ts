@@ -1,11 +1,11 @@
 import { Routes } from '@angular/router';
-import { IncidentReportComponent } from './incident-report/incident-report.component';
-import { ReliefDistributionComponent } from './relief-distribution/relief-distribution.component';
-import { EvacuationCenterComponent } from './evacuation-center/evacuation-center.component';
+import { DailyServiceRecordComponent } from './daily-service-record/daily-service-record.component';
+import { RabiesCaseComponent } from './rabies-case/rabies-case.component';
+import { WaterAnalysisComponent } from './water-analysis/water-analysis.component';
 
 export const routes: Routes = [
-  { path: '', redirectTo: '/incidents', pathMatch: 'full' },
-  { path: 'incidents-record', component: IncidentReportComponent },
-  { path: 'relief-distribution', component: ReliefDistributionComponent },
-  { path: 'evacuation-center', component: EvacuationCenterComponent }
+  { path: '', redirectTo: 'daily-service', pathMatch: 'full' },
+  { path: 'daily-service', component: DailyServiceRecordComponent },
+  { path: 'rabies-case', component: RabiesCaseComponent },
+  { path: 'water-analysis', component: WaterAnalysisComponent }
 ];

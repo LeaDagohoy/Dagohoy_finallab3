@@ -14,16 +14,16 @@ describe('AppComponent', () => {
     expect(app).toBeTruthy();
   });
 
-  it(`should have the 'finals_lab3' title`, () => {
+  it(`should have the 'finals_lab2' title`, () => {
     const fixture = TestBed.createComponent(AppComponent);
     const app = fixture.componentInstance;
-    expect(app.title).toEqual('finals_lab3');
+    expect(app.title).toEqual('finals_lab2');
   });
 
   it('should render title', () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, finals_lab3');
+    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, finals_lab2');
   });
 });

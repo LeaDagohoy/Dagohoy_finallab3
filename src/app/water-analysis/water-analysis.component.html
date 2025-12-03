@@ -1,0 +1,42 @@
+<h2>Water Analysis Results</h2>
+
+<div class="container">
+
+  <form (ngSubmit)="save()" class="form-side">
+    <input type="date" [(ngModel)]="form.date" name="date" required>
+    <input type="text" [(ngModel)]="form.sourceAddress" name="sourceAddress" placeholder="Source Address">
+    
+    <select [(ngModel)]="form.waterStatus" name="waterStatus">
+      <option>Potable</option>
+      <option>Not Potable</option>
+    </select>
+
+    <textarea [(ngModel)]="form.remarks" name="remarks" placeholder="Remarks"></textarea>
+
+    <button type="submit">{{ editId ? 'Update' : 'Add' }}</button>
+  </form>
+
+  <div class="table-side">
+    <table>
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Source Address</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let r of records">
+          <td>{{ r.date }}</td>
+          <td>{{ r.sourceAddress }}</td>
+          <td>{{ r.waterStatus }}</td>
+          <td>
+            <button (click)="edit(r)">Edit</button>
+            <button (click)="remove(r.id)">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
